@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: ds7
+  main:
+    banner-mode: off
